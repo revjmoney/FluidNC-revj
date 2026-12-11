@@ -2,7 +2,7 @@ attrs==22.2.0
 cffi==2.1.1
 cryptography==50.0.2
 distlib==0.4.4
-filelock==4.2.1
+filelock==4.3.0
 jsonrpcserver==5.0.9
 jsonschema==4.17.3
 OSlash==0.6.3
